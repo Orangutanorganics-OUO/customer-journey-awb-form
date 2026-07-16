@@ -15,6 +15,7 @@ const EMPTY = {
   farmerName:   '',
   batchTraceUrl:'',
   quantity:     '',
+  eta:          '',
 };
 
 export default function CustomerForm({ onSaved }) {
@@ -53,11 +54,12 @@ export default function CustomerForm({ onSaved }) {
     { name: 'greeting',     label: 'Greeting' },
     { name: 'productName',  label: 'Product Name' },
     { name: 'productDate',  label: 'Product Date (DD/MM/YYYY)' },
-    { name: 'place',        label: 'Place' },
-    { name: 'altitude',     label: 'Altitude' },
+    { name: 'place',        label: 'Harvest Place' },
+    { name: 'altitude',     label: 'Altitude (in ft)' },
     { name: 'farmerName',   label: 'Farmer Name' },
-    { name: 'batchTraceUrl',label: 'Batch Trace URL' },
+    { name: 'batchTraceUrl',label: 'Batch Trace URL (batch/OUO_TS_83_41)' },
     { name: 'quantity',     label: 'Quantity' },
+    { name: 'eta',          label: 'ETA (DD/MM/YYYY)' },
   ];
 
   return (

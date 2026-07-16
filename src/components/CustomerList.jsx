@@ -14,6 +14,7 @@ const LABELS = {
   farmerName:    'Farmer Name',
   batchTraceUrl: 'Batch Trace URL',
   quantity:      'Quantity',
+  eta:           'ETA',
 };
 
 export default function CustomerList({ refreshKey }) {
